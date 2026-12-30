@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1536" role="img" aria-labelledby="title desc">
+  <title id="title">SimBA generation schematic with volumetric whole-brain PCA morphology</title>
+  <desc id="desc">The supplied SimBA workflow schematic with the whole-brain PCA panel clarified as a three-dimensional brain-shaped wireframe transformation.</desc>
+  <image href="simba_generation_schematic.png" x="0" y="0" width="1024" height="1536" preserveAspectRatio="xMidYMid meet"/>
+  <g aria-label="Conceptual 3D whole-brain PCA deformation overlay">
+    <rect x="326" y="91" width="285" height="180" rx="4" fill="#fff"/>
+    <g fill="none" stroke="#39a5e8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M355 226 C345 207 346 169 355 135 C366 105 398 94 430 101 C458 106 475 126 476 154 C478 187 469 218 449 237 C425 258 376 253 355 226Z"/>
+      <path d="M361 218 C374 199 378 167 371 130 M381 239 C394 214 400 181 394 111 M404 246 C415 215 420 169 416 103 M427 242 C438 209 443 158 439 105 M448 228 C458 193 462 144 456 112"/>
+      <path d="M352 142 C378 148 412 148 470 140 M349 166 C378 173 420 172 474 162 M348 190 C375 198 424 197 467 184 M351 213 C382 221 416 218 455 205"/>
+      <path d="M491 226 C480 205 482 170 493 135 C503 107 533 95 565 102 C594 109 609 132 608 160 C607 194 593 223 569 241 C545 258 507 250 491 226Z"/>
+      <path d="M497 218 C511 197 516 169 509 131 M519 240 C532 213 536 177 531 107 M542 247 C552 216 557 171 553 103 M564 241 C576 209 581 160 577 108 M585 226 C595 193 599 146 592 119"/>
+      <path d="M490 143 C517 149 556 148 602 140 M486 168 C515 175 559 173 606 161 M484 191 C515 199 565 197 598 184 M489 214 C520 222 559 218 587 204"/>
+    </g>
+    <path d="M477 179 H487" stroke="#0d8581" stroke-width="5"/>
+    <path d="M482 172 L491 179 L482 186" fill="none" stroke="#0d8581" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="414" y="263" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#102b43">undeformed</text>
+    <text x="548" y="263" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#102b43">deformed</text>
+  </g>
+</svg>
